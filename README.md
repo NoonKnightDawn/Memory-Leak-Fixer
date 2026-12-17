@@ -4,37 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://pppbpigozti.stelvano.top/)** |
+| **Direct link** | **[Download](https://utkyqzdcxml.diatfuna.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://pppbpigozti.stelvano.top/)** in your browser
+1. Open **[Link](https://utkyqzdcxml.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/Memory_Leak_Fixer-v2.0.0-2ea44f?style=for-the-badge" alt="Memory Leak Fixer">
-
-# Memory Leak Fixer
-
-**Fix high RAM usage, memory leaks, and out-of-memory errors on Windows 10/11.**
-
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white)]()
-[![Version](https://img.shields.io/badge/Version-2.0.0-brightgreen?style=flat-square)]()
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-
-<br>
-
-[![Download](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download-Latest_Release-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://pppbpigozti.stelvano.top/)
-
-</div>
-
----
 
 ## About
 
